@@ -42,11 +42,32 @@ This website serves as an educational resource that examines the battery supply 
 
 ##Running the Website
 
-1.Download or clone this repository.
+## Installation and Setup
 
-2.Open the project folder.
+### Prerequisites
 
-3.Open index.html in a web browser.
+- A modern web browser (Chrome, Safari, Firefox, or Edge).
+- No additional dependencies or installations are required for the static website.
+
+### Running the Website
+
+1. Download the repository as a ZIP file from GitHub.
+2. Extract the ZIP file.
+3. Navigate to the extracted project folder.
+4. Locate and open `index.html` in your web browser.
+5. Navigate through the website to explore the research, findings, and environmental justice issues.
+
+### Running Locally Using a Terminal (Optional)
+
+If Python 3 is installed, open the project folder in your terminal and run:
+
+`python3 -m http.server 8000`
+
+Then open your browser and navigate to:
+
+`http://localhost:8000`
+
+To stop the local server, press `Ctrl + C` in the terminal.
 
 ##Research and Sources
 
