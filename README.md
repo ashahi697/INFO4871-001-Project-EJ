@@ -1,6 +1,6 @@
-#Environmental Justice: The Hidden Cost of Lithium-Ion Batteries
+# Environmental Justice: The Hidden Cost of Lithium-Ion Batteries
 
-##Project Overview
+## Project Overview
 
 This project explores the environmental and social impacts of lithium-ion batteries used in everyday consumer electronics, specifically smartphones and laptops. While these devices have become essential to modern society, their production, distribution, and disposal create environmental justice concerns that disproportionately affect vulnerable communities around the world.
 
